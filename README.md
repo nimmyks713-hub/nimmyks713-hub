@@ -10,7 +10,7 @@
 - 🌱 I’m learning **AI-powered web applications** using React & Python
 - 💬 Ask me about **React, Redux, Next.js, and Django**
 - 📫 Reach me at **nimmyks713@gmail.com**
-- 📄 Know about my experiences — [https://portfolio-9dd31.web.app/](#)
+- 📄 Know about my experiences — [https://portfolio-9dd31.web.app/]
 - ⚡ **Fun fact:** I started teaching code before writing my first serious project 😄
 
 ---
